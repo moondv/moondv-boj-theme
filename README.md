@@ -19,4 +19,5 @@
 
 ## 참고
 백준 온라인 저지, solved.ac, Codeforces와 관계없는 비공식 확장이에요.
+코드는 MIT 라이선스예요(`LICENSE`).
 메뉴 글꼴 Cuprum은 SIL Open Font License를 따라요(`fonts/OFL.txt`).
