@@ -1,0 +1,7 @@
+html[data-arin-theme="dark"] { --bg:#141414; --surface:#1e1e1e; --soft:#2a2a2a; --line:#3d3d3d; --text:#ececec; --muted:#a8a8a8; --link:#8ec5ff; --accent:#8ec5ff; --on:#0c1a2a; --hair:#8ec5ff; }
+html[data-arin-theme="white"] { --bg:#ffffff; --surface:#ffffff; --soft:#f4f4f4; --line:#dddddd; --text:#1f1f1f; --muted:#5f5f5f; --link:#0b5fad; --accent:#0b5fad; --on:#fff; --hair:#0b5fad; }
+html:not([data-arin-theme]), html[data-arin-theme="original"] { --bg:#fff; --surface:#fff; --soft:#f5f5f5; --line:#ddd; --text:#333; --muted:#666; --link:#0076c0; --accent:#0076c0; --on:#fff; --hair:#0076c0; }
+html { color-scheme: only light; }
+html[data-arin-theme="dark"] { color-scheme: dark; }
+html[data-arin-theme="white"] { --ok:#00755a; --bad:#b32d15; --warn:#855600; --info:#0f4c81; --rte:#5f4b8b; }
+html[data-arin-theme="dark"] { --ok:#4fd1ae; --bad:#ff8a75; --warn:#f0b95a; --info:#8ec5ff; --rte:#c3adf0; }

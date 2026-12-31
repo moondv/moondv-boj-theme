@@ -1,0 +1,286 @@
+/* Codeforces 테마: 로고 아래 테두리 둥근 메뉴 한 줄, 작은 글씨, 각진 표 */
+html.arin-retro:is([data-arin-theme="white"],[data-arin-theme="original"]) { --link:#0000cc; --line:#b9b9b9; --soft:#eeeeee; }
+@font-face { font-family:"Arin Cuprum"; font-weight:400; font-display:block; src:url("chrome-extension://__MSG_@@extension_id__/fonts/cuprum-400.woff2") format("woff2"); }
+@font-face { font-family:"Arin Cuprum"; font-weight:600; font-display:block; src:url("chrome-extension://__MSG_@@extension_id__/fonts/cuprum-600.woff2") format("woff2"); }
+html.arin-retro { --lamp:var(--hair); }
+html.arin-retro:is([data-arin-theme="white"],[data-arin-theme="original"]) { --lamp:#3b5998; }
+html.arin-retro.arin-retro {
+  & body { background:var(--bg) !important; font-size:13px; line-height:1.5; }
+  & :is(body,h1,h2,h3,h4,h5,h6,p,a,td,th,li,input,button,select,textarea,.btn) { font-family:Verdana,Arial,"Apple SD Gothic Neo","Malgun Gothic",sans-serif; }
+  & :is(.fa) { font-family:FontAwesome; }
+  & .content :is(a:not(.btn)) { color:var(--link); text-decoration:underline; }
+  & *, & *::before, & *::after { transition:none !important; box-shadow:none !important; text-shadow:none !important; }
+
+  & .content { padding-top:16px !important; }
+  & .page-header { margin:0 0 12px; padding:0 0 4px; border-bottom:1px solid var(--line); }
+  & .page-header h1 { font-size:20px; font-weight:400; }
+  & .headline { margin:16px 0 6px; border-bottom:0 !important; }
+  & .headline h2 { margin:0; padding:0; border-bottom:0 !important; font-size:15px; font-weight:700; }
+  & .problem-text, & .problem-text p { font-size:14px; line-height:1.5; }
+  & :is(.btn,.btn-u,.form-control,.panel,.well,.label,pre,.sampledata,.arin-btn,.arin-switch button,.arin-timer,.arin-search,.arin-search input,.dropdown-menu,.progress) { border-radius:0 !important; }
+  & :is(pre,.sampledata) { padding:6px; border:1px solid var(--line) !important; background:var(--soft) !important; font-family:Consolas,"Courier New",monospace; font-size:13px; }
+
+  & .table { border:1px solid var(--line); border-collapse:collapse; font-size:12px; }
+  & .table :is(th,td) { padding:4px 6px !important; border:1px solid var(--line) !important; text-align:center; }
+  & .table th { background:var(--soft) !important; font-weight:700; }
+
+  & .problem-menu, & .nav-pills { border-bottom:1px solid var(--line); }
+  & .nav-pills>li>a { padding:4px 8px !important; border:0 !important; border-radius:0; background:transparent !important; color:var(--link) !important; }
+  & .nav-pills>li.active>a { color:var(--text) !important; font-weight:700; text-decoration:none; }
+  & .footer-v3 { margin-top:24px; border-top:1px solid var(--line); font-size:12px; }
+  & .arin-retro-search { display:none; }
+}
+.arin-lamp { display:none; }
+html:not(.arin-retro) .arin-retro-search { display:none; }
+
+html.arin-retro.arin-retro.arin-retro {
+  & .header { position:relative; padding:0 0 14px !important; border:0 !important; background:transparent !important; }
+  & .header .dropdown>a::after { display:none !important; }
+  & :is(.topbar,.navbar,.navbar-default) { min-height:0; margin:0; border:0 !important; background:transparent !important; }
+
+  /* 오른쪽 위: 아이디 | 로그아웃 */
+  & .topbar { position:absolute; top:0; left:0; right:0; z-index:2; padding:0; pointer-events:none; }
+  & .topbar .container { display:flex; flex-direction:column; align-items:flex-end; padding-top:24px; }
+  & .topbar .container::before, & .topbar .container::after { display:none; }
+  & .topbar .loginbar { float:none !important; display:flex; align-items:center; margin:0; pointer-events:auto; }
+  & .loginbar li { margin:0 !important; padding:0 !important; }
+  & .loginbar li a { color:var(--link) !important; padding:0 !important; font-size:13px !important; text-decoration:underline !important; text-transform:none !important; }
+  & .header .topbar ul.loginbar li.topbar-devider { top:auto; margin:0 !important; width:auto !important; height:auto !important; border:0; background:none !important; }
+  & .loginbar .topbar-devider::before { content:"\00a0|\00a0"; padding:0; color:var(--text); font-size:14px; }
+
+  & .header .container > .navbar-header { position:relative; float:none; height:62px; margin:0 !important; }
+  & .navbar-toggle { display:none !important; }
+  & .navbar-brand { position:static; float:none; display:inline-block; height:62px; padding:22px 0 0 2px !important; margin:0 !important; line-height:0; }
+  & .navbar-brand img { position:static !important; width:auto !important; height:32px !important; max-height:none !important; margin:0 !important; transform:none !important; }
+
+  /* 메뉴 상자 */
+  & .header .navbar-collapse { display:flex !important; align-items:center; clear:both; position:relative; margin:0 !important; width:auto !important; height:auto !important; min-height:40px; max-height:none !important; padding:0 10px 0 6px !important; overflow:visible !important; border:1px solid #b9b9b9 !important; border-color:var(--line) !important; border-radius:6px !important; background:var(--surface) !important; }
+  & .header .navbar-collapse::before, & .header .navbar-collapse::after { display:none; }
+  & .header .navbar-nav { position:static; float:none; display:flex; flex-wrap:wrap; margin:0 !important; }
+  & .header .navbar-nav>li { float:none; margin:0; }
+  & .header .navbar-nav>li:not(.mega-menu-fullwidth,.arin-lamp) { position:relative; }
+  & .header .navbar-nav>li>a { padding:0 clamp(5px,.9vw,9px) !important; border:0 !important; background:transparent !important; color:var(--text) !important; font-family:"Arin Cuprum","Apple SD Gothic Neo","Malgun Gothic",sans-serif; font-size:17px !important; font-weight:400; line-height:36px; letter-spacing:-.3px; text-decoration:none; text-transform:uppercase; }
+  & .header .navbar-nav>li:has(>a:is([href="/search"],[href="/workbook/top"],[href="/status"],[href="/board/list/all"])) { display:none; }
+  & .header .navbar-nav>.arin-lamp { display:block; position:absolute; left:0; top:30px; height:3px; background:var(--lamp); pointer-events:none; transition:left .2s ease-out,width .2s ease-out !important; }
+  & .header .mega-menu-content>.container { width:100% !important; }
+  & .header .dropdown-menu { display:none; position:absolute !important; top:100%; left:0; float:none; width:auto; min-width:140px; max-height:70vh; margin:0; padding:6px 0; overflow:auto; border:1px solid var(--line) !important; }
+  & .header .mega-menu-fullwidth>.dropdown-menu { right:0; }
+  & .header .dropdown:is(:hover,:focus-within,.open)>.dropdown-menu { display:block; }
+  & .header .dropdown-menu :is(li,a,h3) { border:0 !important; }
+  & .header .dropdown-menu a { padding:4px 12px !important; overflow-wrap:anywhere; font-size:13px; line-height:1.5; white-space:normal; }
+  & .header .mega-menu-content .row { display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); margin:0; }
+  & .header .mega-menu-content .row::before, & .header .mega-menu-content .row::after { display:none; }
+  & .header .mega-menu-content [class*="col-"] { float:none; width:auto; height:auto !important; padding:4px 0; }
+  & .header .mega-menu-content h3 { margin:0; padding:4px 12px; color:var(--text) !important; font-size:13px; font-weight:700; }
+  & .header .mega-menu-content :is(ul,ul li,.container) { margin:0; padding:0; }
+  & .arin-retro-search { display:block; margin:0 0 0 auto; padding:6px 0; }
+  & .arin-retro-search input { width:clamp(90px,14vw,130px); height:22px; padding:0 4px 0 22px; border:1px solid var(--line) !important; border-radius:0 !important; font-size:12px; background:var(--soft) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none' stroke-linecap='round'%3E%3Cpath d='M8.5 11.5L3 17' stroke='%23a9793f' stroke-width='3.5'/%3E%3Ccircle cx='12' cy='7.5' r='5.2' fill='%23dcecf7' stroke='%23888' stroke-width='1.8'/%3E%3C/svg%3E") 3px center/16px no-repeat !important; }
+
+  & .content { padding-top:0 !important; }
+  & .panel .content { padding-top:0 !important; }
+}
+
+@media (prefers-reduced-motion:reduce) { html.arin-retro.arin-retro.arin-retro .header .navbar-nav>.arin-lamp { transition:none !important; } }
+html.arin-retro.arin-retro .content :is(.btn-u,.nav-tabs>li>a) { text-decoration:none; }
+html.arin-retro.arin-retro .CodeMirror.CodeMirror pre { padding:0 4px; border:0 !important; background:transparent !important; font:inherit; }
+html.arin-retro.arin-retro .content .list-group-item.active :is(a,span:not(.badge)) { color:var(--on) !important; }
+
+/* 화면 전체 */
+html.arin-retro.arin-retro.arin-retro {
+  --cap:var(--link); --pill:color-mix(in srgb,var(--text) 28%,var(--bg)); --stripe:color-mix(in srgb,var(--soft) 55%,var(--surface));
+  &:is([data-arin-theme="white"],[data-arin-theme="original"]) { --cap:#3b5998; }
+  & :is(.wrapper,.content,.footer-v3,.footer,.copyright) { background:transparent !important; }
+
+  /* 두 번째 메뉴 */
+  & .content .nav-pills { display:flex; flex-wrap:wrap; gap:2px 0; margin:0 0 6px; padding:0; border:0; }
+  & .content .nav-pills>li { float:none; margin:0; }
+  & .content .nav-pills>li>a { padding:3px 7px !important; border-radius:6px !important; color:var(--text) !important; font-family:"Arin Cuprum","Apple SD Gothic Neo","Malgun Gothic",sans-serif; font-size:15px; font-weight:600; line-height:1.3; letter-spacing:0; text-decoration:none; text-transform:uppercase; }
+  & .content .nav-pills>li.active>a { background:var(--pill) !important; }
+
+  /* 상태 메시지나 설명을 인용문처럼 보이지 않게 한다 */
+  & .content blockquote { margin:0 0 8px; padding:0; border:0 !important; background:none !important; font-size:13px; }
+  & .content blockquote::before, & .content blockquote::after { content:none; }
+
+  /* 두 번째 메뉴의 More */
+  & .arin-moved { display:none !important; }
+  & .content .nav-pills .dropdown-menu { top:100%; min-width:130px; margin:0; padding:6px 0; border:1px solid var(--line) !important; }
+  & .content .nav-pills .dropdown:is(:hover,:focus-within,.open)>.dropdown-menu { display:block; }
+  & .content .nav-pills .dropdown-menu a { padding:4px 12px !important; font-size:13px; text-decoration:none; }
+  & .content .nav-pills .dropdown-menu :is(a:hover,.active a) { background:var(--soft) !important; }
+
+  /* 둥근 상자 */
+  & .arin-round, & .arin-box, & .content .panel { margin:0 0 16px; border:1px solid var(--line) !important; border-radius:6px !important; background:var(--surface) !important; }
+  & .content>.row { margin-bottom:16px; }
+  & .arin-round { padding:16px; }
+  & .arin-box { overflow:hidden; font-size:12px; }
+  & .arin-box>h3, & .content .panel-heading { margin:0; padding:5px 8px; border:0; border-bottom:1px solid var(--line) !important; background:transparent !important; }
+  & .arin-box>h3, & .content .panel-title { color:var(--cap) !important; font-size:14px; font-weight:700; line-height:1.5; }
+  & .content .panel-title::before { content:"→ "; }
+  & .content .headline h2 { color:var(--text); }
+  & .table th { background:var(--surface) !important; }
+  & .table-striped>tbody>tr:nth-child(odd):not(.success,.info,.warning,.danger) { background:var(--stripe); }
+  & .table-striped>tbody>tr:nth-child(even) { background:var(--surface); }
+
+  /* 문제 본문: 상자와 표 없이 글로만 */
+  & .arin-statement :is(.page-header,.page-header h1,.arin-limits p,.problem-text,.problem-text :is(p,li,span,td,th),.headline h2,section li) { font-family:"Helvetica Neue",Helvetica,Arial,"Apple SD Gothic Neo","Malgun Gothic",sans-serif; }
+  & .arin-statement .page-header { position:relative; margin:0; border:0 !important; text-align:center; }
+  & .arin-statement .page-header h1 { margin:8px 0 6px; padding:0 90px; font-size:22px; font-weight:400; }
+  & .arin-statement #problem_title::before { content:attr(data-arin-no); }
+  & .arin-statement .problem-button { position:absolute; top:4px; right:0; float:none !important; }
+  & .arin-statement .table-responsive:has(>.arin-limits) { border:0; }
+  & .arin-star { display:none !important; }
+  & .arin-limits { margin-bottom:18px; text-align:center; }
+  & .arin-limits p { margin:0; font-size:14px; line-height:1.5; }
+  & .arin-statement #description .headline { display:none; }
+  & .arin-statement .headline { margin:14px 0 2px; }
+  & .arin-statement .headline h2 { font-size:16px; }
+  & .arin-statement .problem-text, & .arin-statement .problem-text :is(p,li) { font-size:15px; line-height:1.5; }
+  & .arin-statement .problem-text p { margin:0 0 12px; }
+
+  /* 라벨과 작은 버튼도 글자로 */
+  & .content :is(.problem-label,.label,.badge) { padding:0 2px; border:0 !important; background:none !important; color:var(--muted) !important; font-size:12px; font-weight:400; }
+  & .content :is(.label-success,.problem-label-ac) { color:light-dark(#00755a,#4fd1ae) !important; }
+  & .content .btn-default.btn-default.btn-default { padding:0 !important; border:0 !important; background:none !important; color:var(--link) !important; font-size:13px; text-decoration:underline; }
+  & .arin-switch { gap:0; font-size:13px; }
+  & .arin-switch button { min-height:0; padding:0; border:0 !important; background:none !important; color:var(--link); text-decoration:underline; }
+  & .arin-switch button[aria-pressed="true"] { color:var(--text); font-weight:700; text-decoration:none; }
+  & .arin-switch button+button::before { content:"\00a0|\00a0"; display:inline-block; color:var(--text); font-weight:400; }
+  & .content>.row>.margin-bottom-30 { display:none; }
+  & .content [class*="col-"].arin-replaced~[class*="col-"] { float:none; width:100%; }
+
+  /* 오른쪽 상자 */
+  & .arin-center { display:flex; flex-direction:column; align-items:center; gap:2px; margin:0; padding:10px 8px; text-align:center; }
+  & .arin-center b { color:var(--cap); font-size:13px; }
+  & .arin-dim { color:var(--muted); }
+  & .arin-center .arin-btn { min-width:110px; border-radius:3px !important; font-size:12px; line-height:22px; text-decoration:none; color:var(--on); }
+  & .arin-me { display:flex; justify-content:space-between; gap:8px; padding:10px; text-align:center; }
+  & .arin-me ul { margin:0; padding-left:18px; text-align:left; line-height:1.7; }
+  & .arin-me .arin-photo { display:block; width:72px; height:72px; }
+  & .arin-box table { width:100%; border-collapse:collapse; }
+  & .arin-box :is(th,td) { padding:3px 5px; border:1px solid var(--line); border-width:0 1px 1px 0; text-align:center; }
+  & .arin-box :is(th,td):last-child { border-right:0; }
+  & .arin-box tbody tr:nth-child(odd) { background:var(--stripe); }
+  & .arin-box td a { font-weight:700; text-decoration:none; }
+  & .arin-more { margin:0; padding:4px 8px; background:var(--stripe); text-align:right; }
+
+  /* 프로필 */
+  & .arin-replaced { display:none; }
+  & .arin-profile { display:flex; flex-wrap:wrap; justify-content:space-between; gap:16px; }
+  & .arin-profile>div:first-child { flex:1 1 220px; min-width:0; }
+  & .arin-rank { font-size:13px; }
+  & .arin-profile h1 { margin:0 0 10px; font-size:22px; font-weight:400; line-height:1.3; }
+  & .arin-profile h1:not([class]) { color:var(--text); }
+  & .arin-profile ul { margin:0; padding:0; list-style:none; }
+  & .arin-i { min-height:20px; margin-bottom:8px; padding-left:28px; background-repeat:no-repeat; background-size:20px; line-height:20px; }
+  & .arin-i-dot { margin-bottom:2px; }
+  & .arin-photo-frame { align-self:flex-start; padding:12px; border:1px solid var(--line); text-align:center; font-size:12px; }
+  & .arin-photo-frame .arin-photo { display:block; width:clamp(140px,24vw,256px); aspect-ratio:1; margin-bottom:8px; }
+  & .arin-photo { object-fit:cover; }
+  & .arin-link { padding:0; border:0; background:none; color:var(--link); text-decoration:underline; cursor:pointer; }
+  & [hidden] { display:none !important; }
+  & .arin-chart svg { display:block; width:100%; height:auto; margin-top:8px; }
+  & .arin-chart text { fill:var(--text); font-size:11px; }
+  & .arin-chart line { stroke:var(--line); }
+  & .arin-frame { fill:none; stroke:var(--muted); stroke-width:2; }
+  & .arin-band { opacity:.22; }
+}
+html.arin-retro { & .arin-i-star { background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M10 1.8l2.5 5.3 5.8.7-4.3 4 1.2 5.8L10 14.7l-5.2 2.9L6 11.8l-4.3-4 5.8-.7z' fill='%23f7cf46' stroke='%23b98a12' stroke-linejoin='round'/%3E%3C/svg%3E"); } & .arin-i-blue { background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M10 1.8l2.5 5.3 5.8.7-4.3 4 1.2 5.8L10 14.7l-5.2 2.9L6 11.8l-4.3-4 5.8-.7z' fill='%237fb2ea' stroke='%233c73b0' stroke-linejoin='round'/%3E%3C/svg%3E"); } & .arin-i-gear { background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Ccircle cx='10' cy='10' r='5' fill='none' stroke='%238a8a8a' stroke-width='3.4'/%3E%3Cpath d='M10 1v3M10 16v3M1 10h3M16 10h3M3.6 3.6l2.1 2.1M14.3 14.3l2.1 2.1M3.6 16.4l2.1-2.1M14.3 5.7l2.1-2.1' stroke='%238a8a8a' stroke-width='2.4'/%3E%3C/svg%3E"); } & .arin-i-list { background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Crect x='3' y='2' width='14' height='16' fill='%23fff' stroke='%238a8a8a'/%3E%3Cpath d='M6 6h8M6 9h8M6 12h8M6 15h5' stroke='%235b86bd'/%3E%3C/svg%3E"); } & .arin-i-home { background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M3 9l7-6 7 6v9H3z' fill='%23f3e2c2' stroke='%23a07a3c'/%3E%3Cpath d='M8 18v-5h4v5' fill='%23a07a3c'/%3E%3C/svg%3E"); } }
+.arin-band-bronze, .arin-bar-bronze { fill:#ad5600; }
+.arin-band-silver, .arin-bar-silver { fill:#5b7a98; }
+.arin-band-gold, .arin-bar-gold { fill:#ec9a00; }
+.arin-band-platinum, .arin-bar-platinum { fill:#1fbf8a; }
+.arin-band-diamond, .arin-bar-diamond { fill:#00a4e8; }
+.arin-band-ruby, .arin-bar-ruby { fill:#ff0062; }
+html:not(.arin-retro) :is(.arin-extra,.arin-side,.arin-profile,.arin-chart,.arin-limits) { display:none; }
+
+html.arin-retro.arin-retro.arin-retro {
+  /* 버튼: 회색 기본 버튼 모양 */
+  & :is(.btn,.btn-u,.arin-btn):not(.btn-link,.btn-default) { min-height:26px; padding:3px 12px; border:1px solid var(--muted) !important; border-radius:3px !important; background:var(--soft) !important; color:var(--text) !important; font-size:13px; font-weight:400; line-height:18px; text-decoration:none; }
+  & :is(.btn,.btn-u,.arin-btn):not(.btn-link,.btn-default):hover { background:var(--pill) !important; }
+  & .input-group-btn>:is(.btn,.btn-u) { height:34px; }
+  & .list-group-item.active { background:var(--pill) !important; border-color:var(--line) !important; color:var(--text) !important; }
+  & .content .list-group-item.active :is(a,span:not(.badge)) { color:var(--text) !important; }
+
+  /* 제목 띠는 글자만 */
+  & .breadcrumbs { margin:0; padding:0; border:0 !important; background:none !important; }
+  & .breadcrumbs h1 { margin:0 0 10px; padding:0; font-size:20px; font-weight:400; line-height:1.4; }
+  &:has(.reg-page) .breadcrumbs { display:none; }
+  & .funny-boxes-top-sea { border-top:1px solid var(--line) !important; }
+
+  /* 로그인과 회원가입 */
+  & .content>.row:has(.reg-page)>[class*="col-"] { float:none; width:100%; margin:0; }
+  & .reg-page { max-width:560px; margin:24px auto; padding:0 0 16px; border:1px solid var(--line) !important; border-radius:6px !important; }
+  & .reg-page .reg-header { margin:0 0 16px; padding:0; border:0; text-align:left; }
+  & .reg-page .reg-header h2 { margin:0; padding:6px 10px; border-bottom:1px solid var(--line); color:var(--cap); font-size:15px; font-weight:700; line-height:1.5; }
+  & .reg-page .reg-header h2::before { content:"→ "; }
+  & .reg-page .reg-header p { margin:8px 16px 0; font-size:12px; line-height:1.5; }
+  & .reg-page>.row { margin:0; }
+  & .reg-page>.row>[class*="col-"]:has(>.form-control), & .reg-page>.input-group { display:grid; grid-template-columns:150px minmax(0,1fr); align-items:center; gap:4px 12px; float:none; width:100%; margin:0 0 10px; padding:0 32px 0 16px; }
+  & .reg-page :is(label.arin-extra,[class*="col-"]:has(>.form-control)>label) { margin:0; font-size:13px; font-weight:400; text-align:right; }
+  & .reg-page .input-group-addon { display:none; }
+  & .reg-page .form-control { float:none; width:100%; height:28px; margin:0; padding:2px 6px; font-size:13px; }
+  & .reg-page .reg-profile-hint { grid-column:2; margin:0; font-size:11px; }
+  & .reg-page hr { margin:12px 16px; }
+  & #login_form hr { display:none; }
+  & #login_form>.row:has(.checkbox) { display:flex; flex-direction:column; align-items:center; gap:8px; }
+  & #login_form>.row>[class*="col-"] { float:none; width:auto; margin:0; text-align:center; }
+  & #login_form :is(#submit_button,#submit_preview) { float:none !important; }
+  & #login_form .checkbox label { font-size:13px; }
+  & .arin-form-links { margin-top:14px; text-align:center; font-size:13px; }
+  & #signupForm .text-right { float:none; width:100%; text-align:center; }
+
+  /* 첫 화면 */
+  &.arin-at-home :is(.ad-banner-slot-full,.parallax-counter-v1,.content-sm,.arin-home) { display:none; }
+  & .arin-post { margin:0 0 28px; }
+  & .arin-post h2 { margin:0 0 2px; font-size:20px; font-weight:700; line-height:1.35; }
+  & .arin-post h2 a { color:var(--cap); text-decoration:none; }
+  & .arin-post h2 a:hover { text-decoration:underline; }
+  & .arin-by { margin:0 0 12px; color:var(--muted); font-size:12px; }
+  & .arin-by a { font-weight:700; text-decoration:none; }
+  & .arin-post>p { margin:0 0 10px; color:var(--text); font-size:14px; line-height:1.6; overflow-wrap:anywhere; }
+  & .arin-list { margin:0; padding:6px 8px; list-style:none; line-height:1.5; }
+  & .arin-list li { padding:3px 0; overflow-wrap:anywhere; }
+
+  /* 푸터: 가운데 한 줄씩 */
+  & .footer-v3 { margin-top:32px; padding:14px 0 24px; border-top:1px solid var(--line) !important; }
+  & :is(.footer,.copyright) { padding:0; border:0 !important; text-align:center; }
+  & .footer .row>[class*="col-"] { float:none; width:auto; margin:0 0 4px; }
+  & .footer .thumb-headline { display:none; }
+  & .footer ul { margin:0; }
+  & .footer ul li { display:inline; padding:0; border:0; }
+  & .footer ul li+li::before { content:"\00a0|\00a0"; }
+  & :is(.footer,.copyright) :is(a,li,p,strong) { font-size:12px; font-weight:400; line-height:1.7; color:var(--text) !important; }
+  & :is(.footer,.copyright) a { color:var(--link) !important; text-decoration:underline; }
+  & .copyright .footer-info { margin:0; }
+  & .copyright .footer-info>li { display:inline; }
+  & .copyright .footer-info>li::before { content:none; }
+  & .copyright .footer-info>li+li::before { content:"\00a0|\00a0"; display:inline; width:auto; color:inherit; }
+  & .copyright ul { margin:0; }
+  & .footer-info-bottom { margin-top:4px; padding-top:4px; border:0 !important; }
+  & .footer-info-bottom [class*="col-"] { float:none; width:auto; }
+  & .footer-info-bottom p { float:none !important; margin:0; }
+}
+@media (max-width:560px) {
+  html.arin-retro.arin-retro.arin-retro .reg-page :is(.row>[class*="col-"]:has(>.form-control),.input-group) { grid-template-columns:1fr; padding:0 16px; }
+  html.arin-retro.arin-retro.arin-retro .reg-page :is(label.arin-extra,[class*="col-"]:has(>.form-control)>label) { text-align:left; }
+  html.arin-retro.arin-retro.arin-retro .reg-page .reg-profile-hint { grid-column:1; }
+}
+
+/* 표가 있는 페이지는 창이 좁으면 오른쪽 상자를 아래로 내린다 */
+@media (min-width:992px) {
+  html.arin-retro.arin-retro.arin-retro .content.arin-has-side { display:grid; grid-template-columns:minmax(0,1fr) 230px; column-gap:14px; align-items:start; }
+  html.arin-retro .content.arin-has-side::before, html.arin-retro .content.arin-has-side::after { display:none; }
+  html.arin-retro .arin-has-side>* { grid-column:1; min-width:0; }
+  html.arin-retro .arin-has-side>.arin-second { grid-column:1/-1; }
+  html.arin-retro .arin-has-side>.arin-side { grid-column:2; grid-row:1/span 30; }
+  html.arin-retro .arin-has-side.arin-has-second>.arin-side { grid-row:2/span 30; }
+}
+@media (min-width:760px) {
+  html.arin-retro.arin-retro.arin-retro .content.arin-has-side.arin-has-profile { display:grid; grid-template-columns:minmax(0,1fr) 230px; column-gap:14px; align-items:start; }
+  html.arin-retro .content.arin-has-side.arin-has-profile::before, html.arin-retro .content.arin-has-side.arin-has-profile::after { display:none; }
+  html.arin-retro .arin-has-side.arin-has-profile>* { grid-column:1; min-width:0; }
+  html.arin-retro .arin-has-side.arin-has-profile>.arin-second { grid-column:1/-1; }
+  html.arin-retro .arin-has-side.arin-has-profile>.arin-side { grid-column:2; grid-row:1/span 30; }
+  html.arin-retro .arin-has-side.arin-has-profile.arin-has-second>.arin-side { grid-row:2/span 30; }
+}
+html.arin-retro.arin-retro.arin-retro .arin-photo-frame .arin-photo[src$="images/default.png"] { width:128px; margin-left:auto; margin-right:auto; }

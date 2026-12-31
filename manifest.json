@@ -1,0 +1,78 @@
+{
+  "manifest_version": 3,
+  "name": "문뎊의 백준테마",
+  "version": "1.7.2",
+  "description": "백준 온라인 저지 테마와 확장 기능",
+  "icons": {
+    "16": "images/icon16.png",
+    "48": "images/icon48.png",
+    "128": "images/icon128.png"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "문뎊의 백준테마",
+    "default_icon": "images/icon48.png"
+  },
+  "options_page": "options.html",
+  "permissions": [
+    "storage",
+    "unlimitedStorage"
+  ],
+  "host_permissions": [
+    "*://*.acmicpc.net/*",
+    "https://solved.ac/*"
+  ],
+  "background": {
+    "service_worker": "src/background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "*://*.acmicpc.net/*"
+      ],
+      "exclude_matches": [
+        "*://help.acmicpc.net/*"
+      ],
+      "css": [
+        "css/vars.css",
+        "css/theme.css",
+        "css/ui.css",
+        "css/retro.css",
+        "css/round.css"
+      ],
+      "js": [
+        "src/settings.js",
+        "src/early.js"
+      ],
+      "run_at": "document_start"
+    },
+    {
+      "matches": [
+        "*://*.acmicpc.net/*"
+      ],
+      "exclude_matches": [
+        "*://help.acmicpc.net/*"
+      ],
+      "js": [
+        "src/content.js",
+        "src/i18n.js",
+        "src/retro.js",
+        "src/pages.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "images/default.png",
+        "fonts/cuprum-400.woff2",
+        "fonts/cuprum-600.woff2",
+        "popup.html"
+      ],
+      "matches": [
+        "*://*.acmicpc.net/*"
+      ]
+    }
+  ]
+}

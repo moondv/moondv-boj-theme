@@ -1,0 +1,43 @@
+/* 둥글게 보기: Codeforces 테마와 같이 켜면 둥근 쪽이 이긴다 */
+html.arin-round.arin-round.arin-round {
+  & :is(.btn,.btn-u,.form-control,input:not([type=checkbox],[type=radio]),textarea,select,.chosen-single,.arin-btn) { border-radius:12px !important; }
+  & .btn-group:not(:has(>.btn~.btn))>.btn { border-radius:12px !important; }
+  & .btn-group:has(>.btn~.btn)>.btn:not(:first-child) { border-top-left-radius:0 !important; border-bottom-left-radius:0 !important; }
+  & .btn-group>.btn:has(~.btn) { border-top-right-radius:0 !important; border-bottom-right-radius:0 !important; }
+  & .input-group>:is(.form-control,.input-group-addon):not(:last-child) { border-top-right-radius:0 !important; border-bottom-right-radius:0 !important; }
+  & .input-group>:is(.form-control,.input-group-addon):not(:first-child) { border-top-left-radius:0 !important; border-bottom-left-radius:0 !important; }
+  & .input-group>.input-group-addon:first-child { border-radius:12px 0 0 12px !important; }
+  & :is(pre,.sampledata,.well,.alert,.modal-content,.reg-page,.CodeMirror,.arin-timer,.arin-search) { border-radius:16px !important; }
+  & :is(pre,.sampledata) { padding:12px 16px; }
+  & code { border-radius:6px !important; }
+  & .panel { border-radius:16px !important; overflow:hidden; }
+  & .panel-heading { border-radius:0 !important; }
+  & .dropdown-menu { border-radius:16px !important; }
+  & .header .dropdown-menu, & .arin-groups { border-radius:0 0 16px 16px !important; }
+  & :is(.label,.problem-label,.badge) { padding-left:8px; padding-right:8px; border-radius:999px !important; }
+  & .progress { border-radius:999px !important; overflow:hidden; }
+  & .nav-pills>li>a { border-radius:999px !important; }
+  & .nav-pills>li+li { margin-left:4px; }
+  & .nav-tabs>li>a { border-radius:12px 12px 0 0 !important; }
+  & .pagination>li>:is(a,span) { margin:0 2px; border-radius:12px !important; }
+  & .arin-switch button:first-child { border-radius:12px 0 0 12px !important; }
+  & .arin-switch button:last-child { border-radius:0 12px 12px 0 !important; }
+
+  /* 표는 바깥 테두리 하나만 둥글게 두고 칸 사이 선은 한 줄로 */
+  & .content .table { border:1px solid var(--line) !important; border-collapse:separate !important; border-spacing:0; border-radius:16px !important; overflow:hidden; }
+  & .content .table>*>tr>:is(th,td) { border-width:0 1px 1px 0 !important; border-style:solid !important; border-color:var(--line) !important; }
+  & .content .table>*>tr>:last-child { border-right-width:0 !important; }
+  & .content .table>:last-child>tr:last-child>* { border-bottom-width:0 !important; }
+}
+html.arin-round.arin-round.arin-round {
+  & .CodeMirror.CodeMirror pre { padding:0 4px; border-radius:0 !important; }
+  & .input-group-btn:last-child>:is(.btn,.btn-u) { border-top-left-radius:0 !important; border-bottom-left-radius:0 !important; }
+  & .input-group-btn:first-child>:is(.btn,.btn-u) { border-top-right-radius:0 !important; border-bottom-right-radius:0 !important; }
+  & .chosen-with-drop .chosen-single { border-bottom-left-radius:0 !important; border-bottom-right-radius:0 !important; }
+  & .chosen-drop { border-radius:0 0 12px 12px !important; }
+  & .list-group-item:first-child { border-top-left-radius:16px !important; border-top-right-radius:16px !important; }
+  & .list-group-item:last-child { border-bottom-left-radius:16px !important; border-bottom-right-radius:16px !important; }
+  & :is(.funny-boxes,.terms-list) { border-radius:16px !important; overflow:hidden; }
+  & .funny-boxes { border:1px solid var(--line) !important; }
+  & .tab-v2 .tab-content { border-radius:0 0 16px 16px !important; }
+}

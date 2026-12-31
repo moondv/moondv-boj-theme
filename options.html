@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ko">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>문뎊의 백준테마 설정</title><link rel="stylesheet" href="css/vars.css"><link rel="stylesheet" href="page.css"></head>
+<body>
+<main>
+  <header><img id="preview" src="images/default.png" alt="프로필 사진"><h1>문뎊의 백준테마</h1></header>
+
+  <h2>화면</h2>
+  <div class="field"><span>테마</span><select id="theme"></select></div>
+  <label class="field">넓게 보기 <input type="checkbox" id="wide"></label>
+  <label class="field">둥글게 보기 <input type="checkbox" id="round"></label>
+  <label class="field">Codeforces 테마 <input type="checkbox" id="retro"></label>
+
+  <h2>프로필</h2>
+  <label class="field">프로필 사진 표시 <input type="checkbox" id="avatar"></label>
+  <label class="field">내 백준 아이디 <input type="text" id="myId" placeholder="비우면 로그인한 아이디"></label>
+  <div class="field">사진
+    <span class="buttons">
+      <button type="button" id="photoPick">사진 고르기</button>
+      <button type="button" class="sub" id="photoReset">되돌리기</button>
+    </span>
+  </div>
+  <input type="file" id="photo" accept="image/*" hidden>
+  <label class="field">solved.ac 티어 표시 <input type="checkbox" id="tier"></label>
+  <div class="field"><span>문제 표시</span><select id="problemLabel"><option value="number">번호</option><option value="title">제목</option></select></div>
+
+  <h2>채점 현황</h2>
+  <label class="field">내 코드 보기 버튼 <input type="checkbox" id="showCode"></label>
+  <label class="field">마지막 채점 % 표시 <input type="checkbox" id="lastPercent"></label>
+  <div id="results"></div>
+
+  <h2>검색과 폰트</h2>
+  <label class="field">빠른 검색과 /time 타이머 (Ctrl + / 또는 Alt + /) <input type="checkbox" id="search"></label>
+  <label class="field">글꼴 <input type="text" id="font" placeholder="예: Pretendard"></label>
+  <label class="field">코드 글꼴 <input type="text" id="codeFont" placeholder="예: JetBrains Mono"></label>
+  <label class="field">Google Fonts에서 불러오기 <input type="checkbox" id="webFont"></label>
+
+  <p id="status" class="note" role="status"></p>
+</main>
+<dialog id="crop">
+  <h2>사진 자르기</h2>
+  <canvas id="cropView" width="512" height="512" tabindex="0" aria-label="드래그하거나 방향키로 사진 위치 옮기기"></canvas>
+  <label class="field">확대 <input type="range" id="cropZoom" min="1" max="4" step="0.01" value="1"></label>
+  <div class="buttons">
+    <button type="button" class="sub" id="cropCancel">취소</button>
+    <button type="button" id="cropSave">저장</button>
+  </div>
+</dialog>
+<script src="src/settings.js"></script>
+<script src="dropdown.js"></script>
+<script src="options.js"></script>
+</body>
+</html>

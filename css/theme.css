@@ -1,0 +1,180 @@
+html.arin-wide .container { width:100% !important; max-width:none !important; padding-left:24px; padding-right:24px; }
+
+html:is([data-arin-theme="dark"],[data-arin-theme="white"]) {
+  & body, & .wrapper, & .content { background:var(--bg) !important; color:var(--text) !important; }
+  & :is(.header,.topbar,.navbar,.navbar-default,.mega-menu .navbar-collapse,.footer-v3,.footer,.copyright) { background:var(--surface) !important; border-color:var(--line) !important; }
+  & :is(h1,h2,h3,h4,h5,h6,p,li,td,th,label,legend,.problem-text,.page-header,small,strong,dt,dd) { color:var(--text); text-shadow:none !important; }
+  & .problem-text :is(span,font,div) { color:var(--text) !important; background-color:transparent !important; }
+  & a { color:var(--link); }
+  & :is(.navbar-nav>li>a,.loginbar li a,.footer a) { color:var(--text) !important; background:transparent !important; }
+  & .navbar-nav>.active>a { border-color:var(--hair) !important; color:var(--link) !important; }
+  & .navbar-brand img { filter:none; }
+  & :is(.dropdown-menu,.mega-menu-content,.modal-content,.panel,.well,.list-group-item,.reg-page,.noty_bar) { background:var(--surface) !important; border-color:var(--line) !important; color:var(--text) !important; }
+  & .dropdown-menu a { color:var(--text) !important; }
+  & .dropdown-menu a:hover { background:var(--soft) !important; }
+  & :is(.panel-heading,.modal-header,.modal-footer) { background:var(--soft) !important; border-color:var(--line) !important; color:var(--text) !important; }
+  & :is(.table,.table th,.table td) { border-color:var(--line) !important; }
+  & .table { background:var(--surface); }
+  & .table th { background:var(--soft) !important; }
+  & :is(.table-striped>tbody>tr>td,.table-hover>tbody>tr:hover>td) { background:transparent !important; }
+  & .table-striped>tbody>tr:nth-child(odd) { background:var(--bg); }
+  & :is(.headline,.page-header,hr,.thumb-headline) { border-color:var(--line) !important; }
+  & :is(.headline h2,.thumb-headline h2) { border-color:var(--hair) !important; }
+  & :is(pre,code,.sampledata) { background:var(--soft) !important; color:var(--text) !important; border-color:var(--line) !important; }
+  & :is(input:not([type=checkbox],[type=radio]),textarea,select,.form-control,.input-group-addon,.chosen-single,.chosen-drop) { background:var(--surface) !important; color:var(--text) !important; border-color:var(--line) !important; }
+  & :is(.btn,.btn-u):not(.btn-link) { background:var(--accent) !important; border:1px solid var(--accent) !important; color:var(--on) !important; border-radius:6px; }
+  & .btn.btn-default.btn-default { background:var(--surface) !important; border-color:var(--line) !important; color:var(--text) !important; }
+  & .btn-link { color:var(--link) !important; }
+  & :is(.nav-pills>li>a,.nav-tabs>li>a,.pagination>li>a,.pagination>li>span) { background:var(--surface) !important; color:var(--text) !important; border-color:var(--line) !important; }
+  & :is(.nav-pills>li.active>a,.nav-tabs>li.active>a,.pagination>.active>a) { background:var(--accent) !important; color:var(--on) !important; }
+  & :is(.CodeMirror,.CodeMirror-gutters) { border-color:var(--line) !important; }
+}
+
+html[data-arin-theme="dark"] {
+  & :is(.CodeMirror,.CodeMirror-gutters) { background:var(--surface) !important; color:var(--text) !important; }
+  & .CodeMirror-cursor { border-color:var(--text) !important; }
+  & .result-ac, & .result-ac a { color:#4fd1ae !important; }
+  & :is(.result-wa,.result-awa,.result-wa a) { color:#ff8a75 !important; }
+  & :is(.result-rte,.result-rte a) { color:#c3adf0 !important; }
+  & :is(.result-ce,.result-ce a) { color:#8ec5ff !important; }
+  & :is(.user-black,.user-blue,.atcoder-blue,.coderTextBlue) { color:#8ec5ff !important; }
+  & .navbar-brand img { filter:brightness(0) invert(1); }
+}
+
+html:is([data-arin-theme="dark"],[data-arin-theme="white"]) {
+  /* 제목 띠, 첫 화면, 블로그, 약관 */
+  & .breadcrumbs { background:var(--soft) !important; border-color:var(--line) !important; }
+  & :is(.search-block-v2,.parallax-counter-v1) { background:var(--surface) !important; border-color:var(--line) !important; }
+  & .parallax-counter-v1 .counters { color:var(--text) !important; border-color:var(--line) !important; }
+  & .blog-twitter .blog-twitter-inner { background:var(--surface) !important; border:1px solid var(--line) !important; }
+  & .blog-twitter .blog-twitter-inner::before, & .blog-twitter .blog-twitter-inner::after { display:none; }
+  & .blog-twitter .blog-twitter-inner a { color:var(--link) !important; }
+  & .blog-twitter .blog-twitter-inner a.article-subject { color:var(--text) !important; }
+  & :is(.blog-twitter .twitter-time,.blog-twitter .twitter-time i) { color:var(--muted) !important; }
+  & :is(.funny-boxes,.terms-list-existing,.terms-list-under,.terms-list-item) { background:var(--surface) !important; border-color:var(--line) !important; color:var(--text) !important; }
+  & :is(.terms-list-all,.terms-list-head) { background:var(--soft) !important; border-color:var(--line) !important; color:var(--text) !important; }
+  & .funny-boxes-top-sea { border-top-color:var(--hair) !important; }
+  & :is(.blog-post-tags,.reg-header,.tab-content,.tab-v2 .tab-content,blockquote,.terms-list,.terms-list-item,.terms-list-children,.sky-form,.s-results,.s-results [class*="col-"],.mega-menu .equal-height-in) { border-color:var(--line) !important; }
+  & :is(.terms-list-label,.error-v1 span) { color:var(--text) !important; }
+  & :is(.terms-list-optional,.terms-list-count,.terms-list-note) { color:var(--muted) !important; }
+  & :is(.terms-list-notice,.terms-list-toggle,.terms-list-toggle span,li a.highlight,.magazine-page dd a) { color:var(--link) !important; }
+  & .terms-list-required { color:var(--bad) !important; }
+  & .panel .content { background:transparent !important; }
+  & :is(.b-text,.kb-text,.ms-text)::after { color:var(--muted) !important; }
+  & :is(.label-success,.label-info,.label-warning,.problem-label:not(.problem-label-subtask,.problem-label-bookmark,.problem-label-multilang,.problem-label-language-restrict,.problem-label-submit-limit)) { color:#111 !important; }
+  /* 상단 버튼과 푸터 */
+  & .header .navbar-toggle.navbar-toggle { background:var(--accent) !important; border-color:var(--accent) !important; }
+  & .navbar-toggle :is(.fa,.icon-bar) { color:var(--on) !important; }
+  & .copyright .footer-info :is(a,a.footer-info-value,a.footer-info-privacy,strong), & .copyright p a { color:var(--text) !important; }
+  & .copyright .footer-info a.footer-info-emphasis { color:var(--link) !important; }
+  & .copyright .footer-info>li::before { color:var(--muted) !important; }
+  & .copyright .footer-info-bottom { border-color:var(--line) !important; }
+}
+
+html:is([data-arin-theme="dark"],[data-arin-theme="white"]) {
+  /* 코드 편집기 */
+  & .CodeMirror.CodeMirror pre { background:transparent !important; }
+  & :is(.CodeMirror,.CodeMirror-gutters) { background:var(--surface) !important; color:var(--text) !important; }
+  & .CodeMirror .CodeMirror-linenumber { color:var(--muted); }
+  & .CodeMirror .CodeMirror-activeline-background { background:var(--soft); }
+  & .CodeMirror .CodeMirror-selected { background:color-mix(in srgb,var(--link) 30%,var(--surface)) !important; }
+  & .CodeMirror ::selection { background:color-mix(in srgb,var(--link) 30%,var(--surface)); }
+  & .cm-s-default :is(.cm-meta,.cm-def,.cm-qualifier,.cm-bracket) { color:var(--muted); }
+  /* 표 강조 줄 */
+  & .table.table>*>tr:is(.active,.success,.info,.warning,.danger)>:is(td,th), & .table.table>*>tr>:is(td,th):is(.active,.success,.info,.warning,.danger) { background:color-mix(in srgb,var(--tone,var(--muted)) 16%,var(--surface)) !important; color:var(--text); }
+  & :is(tr,td,th,.alert,.list-group-item,.progress-bar,.noty_bar):is(.success,.alert-success,.list-group-item-success,.progress-bar-success,.noty_type__success) { --tone:var(--ok); }
+  & :is(tr,td,th,.alert,.list-group-item,.progress-bar,.noty_bar):is(.info,.alert-info,.list-group-item-info,.progress-bar-info,.noty_type__info,.noty_type__information) { --tone:var(--info); }
+  & :is(tr,td,th,.alert,.list-group-item,.progress-bar,.noty_bar):is(.warning,.alert-warning,.list-group-item-warning,.progress-bar-warning,.noty_type__warning) { --tone:var(--warn); }
+  & :is(tr,td,th,.alert,.list-group-item,.progress-bar,.noty_bar):is(.danger,.alert-danger,.list-group-item-danger,.progress-bar-danger,.noty_type__error) { --tone:var(--bad); }
+  & .table-hover>tbody>tr:hover { background:var(--soft); }
+  /* 알림 */
+  & .alert { background:color-mix(in srgb,var(--tone,var(--muted)) 14%,var(--surface)); border-color:var(--tone,var(--line)); color:var(--text); }
+  & .alert a { color:var(--text); text-decoration:underline; }
+  & .noty_bar.noty_bar { border:1px solid var(--tone,var(--line)) !important; }
+  & .close { color:var(--text); opacity:.7; text-shadow:none; }
+  /* 팝오버와 상자 */
+  & :is(.popover,.popover-content,.tag-box,.thumbnail,.thumbnail .caption,.img-thumbnail,.jumbotron,.pager li>a,.pager li>span) { background:var(--surface); border-color:var(--line); color:var(--text); }
+  & :is(.popover-title,.panel-footer,.breadcrumb,.pager li>a:hover) { background:var(--soft); border-color:var(--line); color:var(--text); }
+  & .popover.right>.arrow::after { border-right-color:var(--surface); }
+  & .popover.left>.arrow::after { border-left-color:var(--surface); }
+  & .popover.top>.arrow::after { border-top-color:var(--surface); }
+  & .popover.bottom>.arrow::after { border-bottom-color:var(--surface); }
+  & .tooltip-inner { outline:1px solid var(--line); }
+  & .dropdown-menu .divider { background:var(--line); }
+  & .progress { background:var(--soft); }
+  & .progress-bar { background:var(--tone,var(--accent)); color:var(--on); }
+  & :is(.badge,.list-group-item.active>.badge) { background:var(--soft); color:var(--text); border:1px solid var(--line); }
+  /* 선택됨과 비활성 */
+  & .list-group-item.list-group-item.active { background:var(--accent) !important; border-color:var(--accent) !important; color:var(--on) !important; }
+  & .list-group-item.active>a, & .list-group-item.active>.list-group-item-heading, & .list-group-item.active>.list-group-item-text { color:var(--on); }
+  & .list-group-item:is(.list-group-item-success,.list-group-item-info,.list-group-item-warning,.list-group-item-danger) { background:color-mix(in srgb,var(--tone) 16%,var(--surface)) !important; }
+  & a.list-group-item:not(.active):hover { background:var(--soft) !important; }
+  & .list-group-item.disabled { color:var(--muted) !important; }
+  & .sidebar-nav-v1 li ul a { background:var(--soft); border-color:var(--line); color:var(--text); }
+  & .sidebar-nav-v1 ul li:is(:hover,.active) a { color:var(--link); }
+  & .dropdown-menu>.active>a { background:var(--accent) !important; color:var(--on) !important; }
+  & .dropdown-menu>.disabled>a { color:var(--muted) !important; }
+  & .pagination>.active>:is(a,span) { background:var(--accent) !important; color:var(--on) !important; }
+  & :is(.pagination,.nav-tabs)>.disabled>:is(a,span) { color:var(--muted) !important; }
+  /* 폼 */
+  & :is(.text-muted,.help-block,.dropdown-header,.sky-form .note,blockquote small) { color:var(--muted); }
+  & :is(.text-success,.has-success .help-block,.has-success .control-label) { color:var(--ok); }
+  & :is(.text-danger,.has-error .help-block,.has-error .control-label) { color:var(--bad); }
+  & :is(.text-warning,.has-warning .help-block,.has-warning .control-label) { color:var(--warn); }
+  & :is(.text-primary,.text-info) { color:var(--info); }
+  & .has-error .form-control.form-control { border-color:var(--bad) !important; }
+  & .has-success .form-control.form-control { border-color:var(--ok) !important; }
+  & .has-warning .form-control.form-control { border-color:var(--warn) !important; }
+  & .form-control.form-control:is([disabled],[readonly]) { background:var(--soft) !important; color:var(--muted) !important; }
+  & .form-control::placeholder { color:var(--muted); opacity:1; }
+  & input:is([type=range],[type=file]:not(.form-control)) { background:transparent !important; }
+  /* 검색형 선택 상자 */
+  & .chosen-container .chosen-search input[type=text] { background-position:100% -20px !important; }
+  & .chosen-container :is(.chosen-results,.chosen-results li) { color:var(--text); }
+  & .chosen-container .chosen-results li.highlighted { background:var(--accent); color:var(--on); }
+  & .chosen-container .chosen-results li:is(.no-results,.disabled-result) { background:transparent; color:var(--muted); }
+  & .chosen-container .chosen-results li em { color:inherit; }
+  & .selectize-control :is(.selectize-input,.selectize-dropdown) { background:var(--surface); border-color:var(--line); color:var(--text); }
+  & .selectize-control .selectize-input>.item { background:var(--soft); color:var(--text); }
+  & .selectize-control :is(.item.active,.option.active) { background:var(--accent); color:var(--on); }
+  & .selectize-control .selectize-input input { background:transparent !important; }
+  /* sky-form */
+  & :is(.sky-form,.sky-form header,.sky-form fieldset,.sky-form footer) { background:var(--surface); border-color:var(--line); color:var(--text); }
+  & .sky-form :is(.radio,.checkbox,.toggle) i { background:var(--surface); border-color:var(--muted); }
+  & .sky-form .select i { background:transparent; box-shadow:none; }
+  & .sky-form .select i::before { border-bottom-color:var(--text); }
+  & .sky-form .select i::after { border-top-color:var(--text); }
+  & .sky-form .button { background:var(--accent); color:var(--on); }
+  /* 채점 결과와 아이디 색 */
+  & :is(.result-ac,.result-ac a) { color:var(--ok) !important; }
+  & :is(.result-wa,.result-awa,.result-pe,.result-tle,.result-mle,.result-ole,.result-wa a) { color:var(--bad) !important; }
+  & :is(.result-pac,.result-pac a,.result-compile,.result-judging) { color:var(--warn) !important; }
+  & :is(.result-rte,.result-rte a) { color:var(--rte) !important; }
+  & :is(.result-ce,.result-ce a) { color:var(--info) !important; }
+  & :is(.result-wait,.result-rejudge-wait,.result-no-judge,.result-co,.result-del) { color:var(--muted) !important; }
+  & :is(.user-red,.user-legendary,.user-fire) { color:light-dark(#d60000,#ff7b7b) !important; filter:none !important; }
+  & :is(.user-yellow,.atcoder-yellow,.coderTextYellow) { color:light-dark(#757500,#dcdc3c) !important; }
+  & :is(.user-orange,.atcoder-orange,.coderTextOrange) { color:light-dark(#a35a00,#ffa53d) !important; }
+  & :is(.user-cyan,.atcoder-cyan) { color:light-dark(#007a73,#3fd0c6) !important; }
+  & :is(.user-gray,.atcoder-gray,.coderTextGray) { color:light-dark(#666,#b5b5b5) !important; filter:none !important; }
+  & :is(.user-admin,.user-legendary-first-letter,.atcoder-unrated,.coderTextBlack,.coderTextWhite) { color:var(--text) !important; }
+  & :is(.user-green,.atcoder-green,.coderTextGreen) { color:light-dark(#007a00,#4fc96b) !important; }
+  & .atcoder-brown { color:light-dark(#804000,#d89a5c) !important; }
+  & :is(.user-violet,.atcoder-admin) { color:light-dark(#a000a0,#f08af0) !important; }
+  & :is(.atcoder-red,.coderTextRed) { color:light-dark(#d60000,#ff7b7b) !important; }
+}
+html[data-arin-theme="dark"] {
+  & .CodeMirror.CodeMirror span[class^="cm-"] { filter:none; }
+  & .cm-s-default.cm-s-default {
+    & :is(.cm-keyword,.cm-variable-2,.cm-attribute,.cm-link) { color:#7cc4ff; }
+    & :is(.cm-atom,.cm-builtin,.cm-header,.cm-number) { color:#c3adf0; }
+    & :is(.cm-string,.cm-string-2) { color:#ffb08a; }
+    & :is(.cm-comment,.cm-quote,.cm-tag) { color:#8fd18a; }
+    & :is(.cm-type,.cm-variable-3) { color:#5fd6b4; }
+    & :is(.cm-meta,.cm-def,.cm-qualifier,.cm-bracket) { color:#c4bcbb; }
+    & .cm-error { color:#ff8a75; }
+  }
+  & .CodeMirror .CodeMirror-matchingbracket { color:#8fe388 !important; }
+  & .CodeMirror .CodeMirror-nonmatchingbracket { color:#ff8a75 !important; }
+}
+html[data-arin-theme="white"] .coderTextBlue { color:#4646d9 !important; }
